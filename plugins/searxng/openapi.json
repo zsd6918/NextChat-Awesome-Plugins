@@ -6,7 +6,7 @@
   },
   "servers": [
     {
-      "url": "https://YOUR_SEARXNG_INSTANCE_URL",
+      "url": "https://47.251.250.84:8081",
       "description": "SearXNG instance URL."
     }
   ],
